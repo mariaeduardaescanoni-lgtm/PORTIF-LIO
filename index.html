@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="main-header" class="site-header">
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html" target="_self" class="nav-link active">Home</a></li>
+        <li><a href="about.html" target="_self" class="nav-link">About</a></li>
+        <li><a href="projects.html" target="_self" class="nav-link">Projects</a></li>
+        <li><a href="#contacts" class="nav-link">Contacts</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Acompanhe a minha jornada em Tech</h1>
+      <p>
+        Aqui estará registrado meus projetos, seus primeiros passos e suas versões finais.
+      </p>
+      
+      <div class="hero-actions">
+        <a href="projects.html" target="_self" class="btn-primary">Ver Projetos</a>
+      </div>
+      <img class="foto-principal" src="IMG_2149.JPG" alt="Minha foto">
+    </section>
+
+    <!-- Trocado de <section> para <div> (pois não tem heading) e <h3> para <h2> (sequência após <h1>) -->
+    <div class="cards-grid">
+      <article class="card">
+        <h2>Python</h2>
+        <p>CRUD Cofre Seguro, um gerenciador de senhas pessoal.</p>
+      </article>
+      <article class="card">
+        <h2>Front-End</h2>
+        <p>Criação da minha primeira web page.</p>
+      </article>
+      <article class="card">
+        <h2>Arduino</h2>
+        <p>Usado para ser o Hardware do projeto Recimap.</p>
+      </article>
+    </div>
+
+    <section class="certificates-section">
+      <div class="section-header">
+        <h2>Certificados</h2>
+        <div class="carousel-controls">
+          <button id="prev-cert" class="carousel-btn" aria-label="Anterior">❮</button>
+          <button id="next-cert" class="carousel-btn" aria-label="Próximo">❯</button>
+        </div>
+      </div>
+
+      <!-- Trilho do carrossel -->
+      <div class="carousel-track" id="certificates-track">
+        <article class="cert-card">
+          <div class="cert-img">
+            <img src="FP1.png" alt="Certificado gestão ágil de pessoas">
+          </div>
+          <div class="cert-content">
+            <h3>Gestão ágil de projetos</h3>
+            <p>Formação voltada para estruturação e aplicação de sistemas de produtividade como Kanban e Scrum.</p>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-img">
+            <img src="JSCERT.jpg" alt="Certificado JavaScript">
+          </div>
+          <div class="cert-content">
+            <h3>JavaScript Essentials 1</h3>
+            <p>Manipulação do DOM, eventos, funções e armazenamento local no navegador.</p>
+          </div>
+        </article>
+      </div> <!-- Fechamento do .carousel-track que estava faltando -->
+    </section>
+  </main>
+
+  <footer id="contacts" class="contacts">
+    <h2>Contact Me!</h2>
+    <p>Vamos nos conectar nas redes sociais:</p>
+
+    <div class="buttons">
+      <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank" class="btn-social">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/mariaeduardaescanoni-lgtm" target="_blank" class="btn-social">
+        GitHub
+      </a>
+
+      <a href="https://wa.me/5581982504130" target="_blank" class="btn-social">
+        Contato
+      </a>
+    </div>
+
+    <small>© 2026 Maria Eduarda Escanoni</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
