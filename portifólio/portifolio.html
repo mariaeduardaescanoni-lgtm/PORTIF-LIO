@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal | Maria Eduarda Escanoni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="main-header" class="site-header">
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html" target="_self" class="nav-link">Home</a></li>
+        <li><a href="about.html" target="_self" class="nav-link">About</a></li>
+        <li><a href="projects.html" target="_self" class="nav-link active">Projects</a></li>
+        <li><a href="#contacts" class="nav-link">Contacts</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <a href="projects.html" target="_self" class="btn-back-inline">← Voltar para Projetos</a>
+
+    <article class="detail-box">
+      <!-- 1. Título do Projeto 1 -->
+      <div class="detail-header-column">
+        <h1 id="detail-title">Portfólio Pessoal</h1>
+        <a id="detail-repo" href="https://github.com/mariaeduardaescanoni-lgtm" target="_blank" class="btn-primary">
+          Ver Repositório no GitHub ↗
+        </a>
+      </div>
+
+      <!-- 2. Primeiro Parágrafo -->
+      <p id="detail-intro" class="detail-text">
+        Este projeto consiste no desenvolvimento do meu primeiro portfólio web completo, criado para reunir minha trajetória acadêmica, certificados e aplicações práticas desenvolvidas desde o 1º período da faculdade.
+      </p>
+
+      <!-- 3. Barra de Progresso + To-Do List referente ao Projeto 1 -->
+      <section class="detail-section todo-section">
+        <div class="todo-header">
+          <div>
+            <h2>Progresso &amp; To-Do List</h2>
+            <p class="todo-subtitle">As marcações atualizam a barra de progresso automaticamente.</p>
+          </div>
+          <button id="unlock-todo-btn" class="btn-secondary">🔒 Editar To-Do List</button>
+        </div>
+
+        <!-- Barra de progresso respectiva ao Projeto 1 -->
+        <div class="progress-row large">
+          <div class="progress-bar-bg">
+            <div id="detail-progress-fill" class="progress-bar-fill" style="width: 0%;"></div>
+          </div>
+          <span id="detail-progress-text" class="progress-text">0%</span>
+        </div>
+
+        <!-- Formulário oculto (abre após inserir a senha) -->
+        <form id="add-todo-form" class="todo-form hidden">
+          <input type="text" id="new-todo-input" placeholder="Adicionar nova tarefa..." required>
+          <button type="submit" class="btn-primary">Adicionar</button>
+        </form>
+
+        <!-- Lista de tarefas do Projeto 1 -->
+        <ul id="todo-list" class="todo-list">
+          <!-- Renderizado automaticamente pelo script.js -->
+        </ul>
+      </section>
+
+      <!-- 4. Título "Concepção" + Parágrafo -->
+      <section class="detail-section">
+        <h2>Concepção</h2>
+        <p id="detail-conception" class="detail-text">
+          A ideia surgiu da necessidade de construir uma vitrine digital autoral e didática, unindo identidade visual marcante com código limpo em HTML, CSS e JavaScript puros, sem depender de frameworks pesados.
+        </p>
+      </section>
+
+      <!-- 5. Título "Principais Funcionalidades" + Lista com 5 pontos -->
+      <section class="detail-section">
+        <h2>Principais Funcionalidades</h2>
+        <ul id="detail-features" class="features-list">
+          <li>Alternância dinâmica entre Modo Claro e Modo Escuro com persistência no navegador (localStorage).</li>
+          <li>Header fixo que se transforma em pílula flutuante com efeito de desfoque (blur) ao rolar a página.</li>
+          <li>Seção de perfil responsiva de ponta a ponta com moldura adaptável ao conteúdo.</li>
+          <li>Carrossel horizontal interativo para exibição de certificados acadêmicos.</li>
+          <li>Sistema de acompanhamento de progresso dos projetos com To-Do List protegida por senha.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer id="contacts" class="contacts">
+    <h3>Contact Me!</h3>
+    <p>Vamos nos conectar nas redes sociais:</p>
+
+    <div class="buttons">
+      <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank" class="btn-social">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/mariaeduardaescanoni-lgtm" target="_blank" class="btn-social">
+        GitHub
+      </a>
+
+      <a href="https://wa.me/5581982504130" target="_blank" class="btn-social">
+        Contato
+      </a>
+    </div>
+
+    <small>© 2026 Maria Eduarda Escanoni</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
