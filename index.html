@@ -1,65 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css"> 
-    <link rel="JavaScrip" href="script.js">
-    <title>Portifólio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <h1>Duda</h1>
-        <nav class="nav-menu">
-            <ul>
-                <li><a href="index.html" target="_self">Home</a></li>
-                <li><a href="sobre.html" target="_self">About</a></li>
-                <li><a href="projetos.html" target="_self">Projects</a></li>
-            </ul>
-        </nav>
-    </header>
-    <section class="hpcapa">
-            <h2>Hello World!</h2>
-            <img src="imagem.jpg" alt="imagem principal">
-    <section class="javascript">
-        <div class="one">
-            <img src="image.jpg" alt="JavaScrip certification">
-            <h3>Certificado JS Essencials 1</h3>
-            <button>
-                <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank">
-                    <img src="imagem.jpg" alt="linkedin">
-                </a>
-            </button>
-        </div>
-        <div class="python">
-            <img src="image.jpg" alt="Python Certification">
-            <h3>Python certification</h3>
-            <button>
-                <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank">
-                    <img src="imagem.jpg" alt="linkedin">
-                </a>
-            </button>
-        </div>
+
+  <header id="main-header" class="site-header">
+    <nav class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html" target="_self" class="nav-link active">Home</a></li>
+        <li><a href="about.html" target="_self" class="nav-link">About</a></li>
+        <li><a href="projects.html" target="_self" class="nav-link">Projects</a></li>
+        <li><a href="#contacts" class="nav-link">Contacts</a></li>
+      </ul>
+      <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- <span class="badge">Bem-vindo ao meu portfólio</span> -->
+      <img src="imagem.jpg" alt="Minha foto">
+      <h1>Acompanhe a minha jornada em Tech</h1>
+      <p>
+        Aqui estará registrado meus projetos, seus primeiros passos e sua versões finais.
+      </p>
+      <div class="hero-actions">
+        <a href="projects.html" target="_self" class="btn-primary">Ver Projetos</a>
+        <!-- <a href="about.html" target="_self" class="btn-secondary">Sobre Mim</a> -->
+      </div>
     </section>
-    <footer class="contacts">
-        <h3>Contact Me!</h3>
-        <div class="buttons">
-            <button>
-                <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank">
-                    <img src="imagem.jpg" alt="linkedin">
-                </a>
-            </button>
-            <button>
-                <a href="https://github.com/mariaeduardaescanoni-lgtm" target="_blank">
-                    <img src="imagem.jpg" alt="github">
-                </a>
-            </button>
-            <button>
-                <a href="https://" target="_blank">
-                    <img src="imagem.jpg" alt="instagram">
-                </a>
-            </button>
+    <section class="cards-grid">
+      <article class="card">
+        <h3>Python</h3>
+        <p>CRUD Cofre Seguro, um gerenciador de senhas pessoal.</p>
+      </article>
+      <article class="card">
+        <h3>Front-End</h3>
+        <p>Criação da minha primeira web page.</p>
+      </article>
+      <article class="card">
+        <h3>Arduino</h3>
+        <p>Usado para ser o Hardware do projeto Recimap.</p>
+      </article>
+    </section>
+    <section class="certificates-section">
+      <div class="section-header">
+        <h2>Certificados</h2>
+        <div class="carousel-controls">
+          <button id="prev-cert" class="carousel-btn" aria-label="Anterior">❮</button>
+          <button id="next-cert" class="carousel-btn" aria-label="Próximo">❯</button>
         </div>
-    </footer>
+      </div>
+
+  <!-- Trilho do carrossel -->
+    <div class="carousel-track" id="certificates-track">
+      
+      <!-- Cartão 1 -->
+      <article class="cert-card">
+        <div class="cert-img">
+          <img src="FP1.png" alt="Certificado gestão ágil de pessoas">
+        </div>
+        <div class="cert-content">
+          <h3>Gestão ágil de projetos</h3>
+          <p>Formação voltada para estruturação e aplicação de sitemas de produtividade como Kanban e Scrum.</p>
+        </div>
+      </article>
+
+    <!-- Cartão 2 -->
+    <article class="cert-card">
+      <div class="cert-img">
+        <img src="" alt="Certificado JavaScript">
+      </div>
+      <div class="cert-content">
+        <h3>JavaScript Essentials 1</h3>
+        <p>Manipulação do DOM, eventos, funções e armazenamento local no navegador.</p>
+      </div>
+    </article>
+  </section>
+  </main>
+  <footer id="contacts" class="contacts">
+    <h3>Contact Me!</h3>
+    <p>Vamos nos conectar nas redes sociais:</p>
+
+    <div class="buttons">
+      <a href="https://www.linkedin.com/in/maria-eduarda-escanoni/" target="_blank" class="btn-social">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/mariaeduardaescanoni-lgtm" target="_blank" class="btn-social">
+        GitHub
+      </a>
+
+      <a href="https://wa.me/5581982504130" target="_blank" class="btn-social">
+        Contato
+      </a>
+    </div>
+
+    <small>© 2026 Maria Eduarda Escanoni</small>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
